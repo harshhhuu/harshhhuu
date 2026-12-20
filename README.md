@@ -2,7 +2,7 @@
 
 I build AI agents and the software people use to supervise them. The part I care most about is **what happens when the model is unsure**. In GhostDesk, that means flagging an invoice for review. In HawkEye, it means showing an analyst why a network connection looked suspicious.
 
-[LinkedIn](https://www.linkedin.com/in/harsh-makwana-389137291) · [All repositories](https://github.com/harshhhuu?tab=repositories)
+[Portfolio](https://portfolio-xi-ruby-19.vercel.app) · [LinkedIn](https://www.linkedin.com/in/harsh-makwana-389137291) · [All repositories](https://github.com/harshhhuu?tab=repositories)
 
 ## Selected work
 
